@@ -1,1 +1,0 @@
-Save the time and hassle of shuffling and get straight to playing your hand by using automatic card shuffler. With the automatic card shuffler, you can completely shuffle one or two decks of playing cards in just seconds. Spend more time playing and less time shuffling.
