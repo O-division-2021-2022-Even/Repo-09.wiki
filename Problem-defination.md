@@ -1,5 +1,6 @@
 # Autotmatic card shuffling machine
-1. **Need statement**:
+1. **Need statement**:In an art craft there is a need for machine that can
+shuffle deck of cards
 2. **Designers**:Sakshi,Krupa,Girish,Prajwal
 3. **Client**:Mr.Prashant Udapudi
 
@@ -17,4 +18,21 @@
 |10.|What are other requirements of machine?|sense empty and filled card slots|Function|
 |11.|What are other requirements of machine?|shuffle cards|Function|
 |12.|What are other requirements of machine?|Shuffling cards without damaging a single card|Function|
+
+# IDENTIFIYING OBJECTS:
+|SI.NO|Objectives|
+|-----|----------|
+|1.|Automatic card shuffling machine|
+|2.|Portable|
+|3.|Light weighted|
+|4.|Attractive and have a good grip|
+### Problem defination 1.1:
+Design a Automatic card shuffling machine which is portable and light weight.The machine should look attractive and have a good grip
+# IDENTIFIYING FUNCTIONS:
+|SI.NO|Functions|
+|-----|---------|
+|1.|More spped than that of shuffling mnually|
+|2.|Should sense empty and filled card slots|
+|3.|Should shuffle cards|
+|4.|Shuffling cards without damaging a single card|
 
