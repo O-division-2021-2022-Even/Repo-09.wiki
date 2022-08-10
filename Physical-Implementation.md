@@ -1,5 +1,6 @@
 ## Sprint 1:Shuffling
 >Casing
+
 >Shuffling: DC motors, rollers with nylon rods.
 ![sprint 1](https://user-images.githubusercontent.com/105227950/183988011-100ba119-8618-47be-b7bc-c04eb77d1c72.jpeg)
 ## Sprint 2: Dispensing
